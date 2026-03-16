@@ -17,7 +17,7 @@ module.exports = {
     },
     plugins: [
         new HtmlWebpackPlugin({
-            title: 'Интернет-магазин',
+            title: 'Магазин',
             template: path.resolve(__dirname, './src/template.html'),
             filename: 'index.html'
         })
