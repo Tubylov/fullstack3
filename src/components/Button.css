@@ -1,0 +1,8 @@
+.Button {
+    min-width: 150px;
+    height: 40px;
+    padding: 0px 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}

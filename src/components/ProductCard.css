@@ -1,0 +1,32 @@
+.ProductCard {
+    width: 250px;
+    height: 360px;
+    box-shadow: 0px 0px 20px 2px #999;
+    border-radius: 10px;
+}
+.ProductCard img {
+    width: 250px;
+    height: 250px;
+}
+.ProductCard__header {
+    width: 250px;
+    height: 30px;
+    line-height: 30px;
+    font-size: 18px;
+}
+.ProductCard__price {
+    width: 250px;
+    height: 30px;
+    line-height: 30px;
+}
+.ProductCard__controls {
+    display: flex;
+    padding: 0px 10px;
+}
+.ProductCard__controls button{
+    min-width: 30px;
+}
+.ProductCard__count {
+    width: 100%;
+    line-height: 40px;
+}
